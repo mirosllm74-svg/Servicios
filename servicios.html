@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Servicios de Salud Mental para Adolescentes</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        background: linear-gradient(135deg, #f8d3ff, #d8b4fe);
+        color:#4a148c;
+    }
+
+    header{
+        background: linear-gradient(90deg, #ff66c4, #9c27b0);
+        color:white;
+        text-align:center;
+        padding:40px;
+    }
+
+    header h1{
+        font-size:2.5rem;
+    }
+
+    header p{
+        margin-top:10px;
+        font-size:1.1rem;
+    }
+
+    .contenedor{
+        width:90%;
+        max-width:1200px;
+        margin:auto;
+        padding:40px 0;
+    }
+
+    .servicios{
+        display:grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap:25px;
+    }
+
+    .card{
+        background:white;
+        border-radius:15px;
+        padding:25px;
+        text-align:center;
+        box-shadow:0 4px 12px rgba(0,0,0,0.15);
+        transition:0.3s;
+    }
+
+    .card:hover{
+        transform:translateY(-8px);
+    }
+
+    .card h3{
+        color:#e91e63;
+        margin-bottom:15px;
+    }
+
+    .info{
+        background:#f3e5f5;
+        padding:40px;
+        border-radius:15px;
+        margin-top:40px;
+        text-align:center;
+    }
+
+    .boton{
+        display:inline-block;
+        margin-top:20px;
+        background:#e91e63;
+        color:white;
+        text-decoration:none;
+        padding:12px 25px;
+        border-radius:30px;
+        transition:0.3s;
+    }
+
+    .boton:hover{
+        background:#ad1457;
+    }
+
+    footer{
+        background:#6a1b9a;
+        color:white;
+        text-align:center;
+        padding:20px;
+        margin-top:40px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Salud Mental para Adolescentes</h1>
+    <p>Apoyo, orientación y bienestar emocional para construir un futuro saludable.</p>
+</header>
+
+<section class="contenedor">
+    <h2 style="text-align:center; margin-bottom:30px;">Nuestros Servicios</h2>
+
+    <div class="servicios">
+
+        <div class="card">
+            <h3>🧠 Terapia Psicológica</h3>
+            <p>Sesiones individuales para ayudar a los adolescentes a manejar emociones, estrés y ansiedad.</p>
+        </div>
+
+        <div class="card">
+            <h3>💬 Orientación Emocional</h3>
+            <p>Espacios seguros para hablar sobre problemas personales, escolares o familiares.</p>
+        </div>
+
+        <div class="card">
+            <h3>👨‍👩‍👧 Apoyo Familiar</h3>
+            <p>Asesoramiento para fortalecer la comunicación y las relaciones dentro del hogar.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌱 Talleres de Bienestar</h3>
+            <p>Actividades enfocadas en autoestima, resiliencia y habilidades sociales.</p>
+        </div>
+
+        <div class="card">
+            <h3>📚 Manejo del Estrés Escolar</h3>
+            <p>Estrategias para afrontar la presión académica y mejorar la organización personal.</p>
+        </div>
+
+        <div class="card">
+            <h3>❤️ Prevención y Concientización</h3>
+            <p>Programas educativos sobre salud mental y prevención de riesgos emocionales.</p>
+        </div>
+
+    </div>
+
+    <div class="info">
+        <h2>¿Por qué es importante la salud mental?</h2>
+        <p>
+            La salud mental influye en cómo los adolescentes piensan, sienten y actúan.
+            Un acompañamiento adecuado ayuda a desarrollar confianza, mejorar relaciones
+            y enfrentar los desafíos de la vida diaria.
+        </p>
+
+        <a href="#" class="boton">Solicitar Información</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Servicios de Salud Mental para Adolescentes | Bienestar y apoyo emocional</p>
+</footer>
+
+</body>
+</html>
